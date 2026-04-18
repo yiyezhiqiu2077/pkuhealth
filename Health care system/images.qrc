@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/new/prefix1">
+        <file alias="健身">261fa5c3231c377674aeb1baaf421bb1.jpeg</file>
+        <file alias="跑步">f54a87fd698a7c45adb8b0dcd870dd16.jpeg</file>
+    </qresource>
+</RCC>

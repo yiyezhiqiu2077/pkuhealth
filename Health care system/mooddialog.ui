@@ -1,0 +1,801 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>mooddialog</class>
+ <widget class="QDialog" name="mooddialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>637</width>
+    <height>463</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <widget class="QWidget" name="widget" native="true">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>10</y>
+     <width>621</width>
+     <height>441</height>
+    </rect>
+   </property>
+   <widget class="QWidget" name="gridLayoutWidget">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>100</y>
+      <width>561</width>
+      <height>331</height>
+     </rect>
+    </property>
+    <layout class="QGridLayout" name="gridLayout">
+     <item row="3" column="2">
+      <widget class="QLabel" name="label_25">
+       <property name="styleSheet">
+        <string notr="true">background-color: #d9b8ff;
+color: #6a3093;
+border: 2px solid #6a3093;
+    border-radius: 8px;
+    padding: 5px;
+    font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>14😐</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="6">
+      <widget class="QLabel" name="label_22">
+       <property name="styleSheet">
+        <string notr="true">background-color: #a8e6cf; 
+ color: #1e6f5c;           
+ border: 2px solid #1e6f5c;  
+ border-radius: 8px;       
+ padding: 5px;             
+ font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>11😊</string>
+       </property>
+      </widget>
+     </item>
+     <item row="3" column="5">
+      <widget class="QLabel" name="label_28">
+       <property name="styleSheet">
+        <string notr="true">background-color: #a8e6cf; 
+ color: #1e6f5c;           
+ border: 2px solid #1e6f5c;  
+ border-radius: 8px;       
+ padding: 5px;             
+ font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>17😊</string>
+       </property>
+      </widget>
+     </item>
+     <item row="4" column="4">
+      <widget class="QLabel" name="label_34">
+       <property name="styleSheet">
+        <string notr="true">background-color: #fdffb6;
+    color: #f9a828;
+    border: 2px solid #f9a828;
+    border-radius: 8px;
+    padding: 5px;
+    font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>23😕</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="6">
+      <widget class="QLabel" name="label_15">
+       <property name="styleSheet">
+        <string notr="true">background-color: #a6dcef;
+color: #1e56a0;
+border: 2px solid #1e56a0;
+border-radius: 8px;
+padding: 5px;
+font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>4🙂</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="0">
+      <widget class="QLabel" name="label_9">
+       <property name="styleSheet">
+        <string notr="true"> background-color: #a8e6cf; 
+ color: #1e6f5c;           
+ border: 2px solid #1e6f5c;  
+ border-radius: 8px;       
+ padding: 5px;             
+ font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>28😊</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="1">
+      <widget class="QLabel" name="label_17">
+       <property name="styleSheet">
+        <string notr="true">background-color: #a8e6cf; 
+ color: #1e6f5c;           
+ border: 2px solid #1e6f5c;  
+ border-radius: 8px;       
+ padding: 5px;             
+ font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>6😊</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="6">
+      <widget class="QLabel" name="label_8">
+       <property name="font">
+        <font>
+         <family>华文行楷</family>
+         <pointsize>15</pointsize>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">border: 3px double #3498db;
+border-radius: 5px;
+background-clip: padding-box;</string>
+       </property>
+       <property name="text">
+        <string>日</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="1">
+      <widget class="QLabel" name="label_10">
+       <property name="styleSheet">
+        <string notr="true">background-color: #a8e6cf; 
+ color: #1e6f5c;           
+ border: 2px solid #1e6f5c;  
+ border-radius: 8px;       
+ padding: 5px;             
+ font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>29😊</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="3">
+      <widget class="QLabel" name="label_12">
+       <property name="styleSheet">
+        <string notr="true">background-color: #a8e6cf; 
+ color: #1e6f5c;           
+ border: 2px solid #1e6f5c;  
+ border-radius: 8px;       
+ padding: 5px;             
+ font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>1😊</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="2">
+      <widget class="QLabel" name="label_18">
+       <property name="styleSheet">
+        <string notr="true">background-color: #a8e6cf; 
+ color: #1e6f5c;           
+ border: 2px solid #1e6f5c;  
+ border-radius: 8px;       
+ padding: 5px;             
+ font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>7😊</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="3">
+      <widget class="QLabel" name="label_5">
+       <property name="font">
+        <font>
+         <family>华文行楷</family>
+         <pointsize>15</pointsize>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">border: 3px double #3498db;
+border-radius: 5px;
+background-clip: padding-box;</string>
+       </property>
+       <property name="text">
+        <string>四</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+     <item row="3" column="4">
+      <widget class="QLabel" name="label_27">
+       <property name="styleSheet">
+        <string notr="true">background-color: #a8e6cf; 
+ color: #1e6f5c;           
+ border: 2px solid #1e6f5c;  
+ border-radius: 8px;       
+ padding: 5px;             
+ font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>16😊</string>
+       </property>
+      </widget>
+     </item>
+     <item row="3" column="1">
+      <widget class="QLabel" name="label_24">
+       <property name="styleSheet">
+        <string notr="true">background-color: #a8e6cf; 
+ color: #1e6f5c;           
+ border: 2px solid #1e6f5c;  
+ border-radius: 8px;       
+ padding: 5px;             
+ font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>13😊</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="0">
+      <widget class="QLabel" name="label_2">
+       <property name="font">
+        <font>
+         <family>华文行楷</family>
+         <pointsize>15</pointsize>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">border: 3px double #3498db;
+border-radius: 5px;
+background-clip: padding-box;</string>
+       </property>
+       <property name="text">
+        <string>一</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+     <item row="3" column="3">
+      <widget class="QLabel" name="label_26">
+       <property name="styleSheet">
+        <string notr="true">background-color: #a8e6cf; 
+ color: #1e6f5c;           
+ border: 2px solid #1e6f5c;  
+ border-radius: 8px;       
+ padding: 5px;             
+ font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>15😊</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="2">
+      <widget class="QLabel" name="label_11">
+       <property name="styleSheet">
+        <string notr="true">background-color: #a6dcef;
+color: #1e56a0;
+border: 2px solid #1e56a0;
+border-radius: 8px;
+padding: 5px;
+font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>30🙂</string>
+       </property>
+      </widget>
+     </item>
+     <item row="4" column="3">
+      <widget class="QLabel" name="label_33">
+       <property name="styleSheet">
+        <string notr="true">background-color: #d9b8ff;
+color: #6a3093;
+border: 2px solid #6a3093;
+    border-radius: 8px;
+    padding: 5px;
+    font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>22😐</string>
+       </property>
+      </widget>
+     </item>
+     <item row="4" column="5">
+      <widget class="QLabel" name="label_35">
+       <property name="styleSheet">
+        <string notr="true">background-color: #a8e6cf; 
+ color: #1e6f5c;           
+ border: 2px solid #1e6f5c;  
+ border-radius: 8px;       
+ padding: 5px;             
+ font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>24😊</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="4">
+      <widget class="QLabel" name="label_13">
+       <property name="styleSheet">
+        <string notr="true">background-color: #a8e6cf; 
+ color: #1e6f5c;           
+ border: 2px solid #1e6f5c;  
+ border-radius: 8px;       
+ padding: 5px;             
+ font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>2😊</string>
+       </property>
+      </widget>
+     </item>
+     <item row="4" column="6">
+      <widget class="QLabel" name="label_36">
+       <property name="styleSheet">
+        <string notr="true">background-color: #a8e6cf; 
+ color: #1e6f5c;           
+ border: 2px solid #1e6f5c;  
+ border-radius: 8px;       
+ padding: 5px;             
+ font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>25😊</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QLabel" name="label_3">
+       <property name="font">
+        <font>
+         <family>华文行楷</family>
+         <pointsize>15</pointsize>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">border: 3px double #3498db;
+border-radius: 5px;
+background-clip: padding-box;</string>
+       </property>
+       <property name="text">
+        <string>二</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+     <item row="3" column="6">
+      <widget class="QLabel" name="label_29">
+       <property name="styleSheet">
+        <string notr="true">background-color: #a6dcef;
+color: #1e56a0;
+border: 2px solid #1e56a0;
+border-radius: 8px;
+padding: 5px;
+font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>18🙂</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="4">
+      <widget class="QLabel" name="label_20">
+       <property name="styleSheet">
+        <string notr="true">background-color: #ffaaa5;
+    color: #ff4b5c;
+    border: 2px solid #ff4b5c;
+    border-radius: 8px;
+    padding: 5px;
+    font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>9😞</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="0">
+      <widget class="QLabel" name="label_16">
+       <property name="styleSheet">
+        <string notr="true">background-color: #d9b8ff;
+color: #6a3093;
+border: 2px solid #6a3093;
+    border-radius: 8px;
+    padding: 5px;
+    font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>5😐</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="5">
+      <widget class="QLabel" name="label_21">
+       <property name="styleSheet">
+        <string notr="true">background-color: #a8e6cf; 
+ color: #1e6f5c;           
+ border: 2px solid #1e6f5c;  
+ border-radius: 8px;       
+ padding: 5px;             
+ font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>10😊</string>
+       </property>
+      </widget>
+     </item>
+     <item row="4" column="1">
+      <widget class="QLabel" name="label_31">
+       <property name="styleSheet">
+        <string notr="true">background-color: #ffaaa5;
+    color: #ff4b5c;
+    border: 2px solid #ff4b5c;
+    border-radius: 8px;
+    padding: 5px;
+    font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>20😞</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="2">
+      <widget class="QLabel" name="label_4">
+       <property name="font">
+        <font>
+         <family>华文行楷</family>
+         <pointsize>15</pointsize>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">border: 3px double #3498db;
+border-radius: 5px;
+background-clip: padding-box;
+</string>
+       </property>
+       <property name="text">
+        <string>三</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="4">
+      <widget class="QLabel" name="label_6">
+       <property name="font">
+        <font>
+         <family>华文行楷</family>
+         <pointsize>15</pointsize>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">border: 3px double #3498db;
+border-radius: 5px;
+background-clip: padding-box;</string>
+       </property>
+       <property name="text">
+        <string>五</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+     <item row="4" column="2">
+      <widget class="QLabel" name="label_32">
+       <property name="styleSheet">
+        <string notr="true">background-color: #a8e6cf; 
+ color: #1e6f5c;           
+ border: 2px solid #1e6f5c;  
+ border-radius: 8px;       
+ padding: 5px;             
+ font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>21😊</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="3">
+      <widget class="QLabel" name="label_19">
+       <property name="styleSheet">
+        <string notr="true">background-color: #fdffb6;
+    color: #f9a828;
+    border: 2px solid #f9a828;
+    border-radius: 8px;
+    padding: 5px;
+    font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>8😕</string>
+       </property>
+      </widget>
+     </item>
+     <item row="4" column="0">
+      <widget class="QLabel" name="label_30">
+       <property name="styleSheet">
+        <string notr="true">background-color: #a8e6cf; 
+ color: #1e6f5c;           
+ border: 2px solid #1e6f5c;  
+ border-radius: 8px;       
+ padding: 5px;             
+ font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>19😊</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="5">
+      <widget class="QLabel" name="label_14">
+       <property name="styleSheet">
+        <string notr="true">background-color: #a8e6cf; 
+ color: #1e6f5c;           
+ border: 2px solid #1e6f5c;  
+ border-radius: 8px;       
+ padding: 5px;             
+ font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>3😊</string>
+       </property>
+      </widget>
+     </item>
+     <item row="3" column="0">
+      <widget class="QLabel" name="label_23">
+       <property name="styleSheet">
+        <string notr="true">background-color: #fdffb6;
+    color: #f9a828;
+    border: 2px solid #f9a828;
+    border-radius: 8px;
+    padding: 5px;
+    font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>12😕</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="5">
+      <widget class="QLabel" name="label_7">
+       <property name="font">
+        <font>
+         <family>华文行楷</family>
+         <pointsize>15</pointsize>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">border: 3px double #3498db;
+border-radius: 5px;
+background-clip: padding-box;</string>
+       </property>
+       <property name="text">
+        <string>六</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+     <item row="5" column="0">
+      <widget class="QLabel" name="label_37">
+       <property name="text">
+        <string>26</string>
+       </property>
+      </widget>
+     </item>
+     <item row="5" column="1">
+      <widget class="QLabel" name="label_38">
+       <property name="text">
+        <string>27</string>
+       </property>
+      </widget>
+     </item>
+     <item row="5" column="2">
+      <widget class="QLabel" name="label_39">
+       <property name="text">
+        <string>28</string>
+       </property>
+      </widget>
+     </item>
+     <item row="5" column="3">
+      <widget class="QLabel" name="label_40">
+       <property name="text">
+        <string>29</string>
+       </property>
+      </widget>
+     </item>
+     <item row="5" column="4">
+      <widget class="QLabel" name="label_41">
+       <property name="text">
+        <string>30</string>
+       </property>
+      </widget>
+     </item>
+     <item row="5" column="5">
+      <widget class="QLabel" name="label_42">
+       <property name="text">
+        <string>31</string>
+       </property>
+      </widget>
+     </item>
+     <item row="5" column="6">
+      <widget class="QLabel" name="label_43">
+       <property name="text">
+        <string>1</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </widget>
+   <widget class="QWidget" name="horizontalLayoutWidget">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>40</y>
+      <width>561</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <layout class="QHBoxLayout" name="horizontalLayout">
+     <item>
+      <widget class="QPushButton" name="happyBtn">
+       <property name="font">
+        <font>
+         <pointsize>15</pointsize>
+        </font>
+       </property>
+       <property name="text">
+        <string>😊</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="horizontalSpacer">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="goodBtn">
+       <property name="font">
+        <font>
+         <pointsize>15</pointsize>
+        </font>
+       </property>
+       <property name="text">
+        <string>🙂</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="horizontalSpacer_2">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="neutralBtn">
+       <property name="font">
+        <font>
+         <pointsize>15</pointsize>
+        </font>
+       </property>
+       <property name="text">
+        <string>😐</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="horizontalSpacer_3">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="badBtn">
+       <property name="font">
+        <font>
+         <pointsize>15</pointsize>
+        </font>
+       </property>
+       <property name="text">
+        <string>😕</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="horizontalSpacer_4">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="awfulBtn">
+       <property name="font">
+        <font>
+         <pointsize>15</pointsize>
+        </font>
+       </property>
+       <property name="text">
+        <string>😞</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </widget>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>10</y>
+      <width>281</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>华文行楷</family>
+      <pointsize>15</pointsize>
+     </font>
+    </property>
+    <property name="text">
+     <string>你的今日心情如何？</string>
+    </property>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

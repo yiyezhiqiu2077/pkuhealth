@@ -1,0 +1,128 @@
+{
+    "breakfast": [
+        {
+            "calories": 320,
+            "description": "蔬菜鸡蛋卷 + 无糖豆浆 + 奇异果"
+        },
+        {
+            "calories": 380,
+            "description": "红薯粥 + 茶叶蛋 + 凉拌菠菜"
+        },
+        {
+            "calories": 420,
+            "description": "鸡蛋白菜饺子（10个） + 黑咖啡"
+        },
+        {
+            "calories": 280,
+            "description": "希腊酸奶（无糖） + 蓝莓 + 杏仁片"
+        },
+        {
+            "calories": 360,
+            "description": "全麦三明治（火腿+生菜+番茄） + 脱脂牛奶"
+        },
+        {
+            "calories": 400,
+            "description": "藜麦沙拉（虾仁+牛油果+圣女果）"
+        },
+        {
+            "calories": 340,
+            "description": "南瓜小米粥 + 水煮鸡胸肉（100g）"
+        },
+        {
+            "calories": 450,
+            "description": "培根煎蛋 + 全麦吐司 + 橙汁"
+        },
+        {
+            "calories": 310,
+            "description": "奇亚籽布丁（杏仁奶基底） + 草莓"
+        },
+        {
+            "calories": 390,
+            "description": "韩式海带汤 + 糙米饭（小碗）"
+        }
+    ],
+    "lunch": [
+        {
+            "calories": 580,
+            "description": "黑椒牛排（150g） + 烤时蔬 + 杂粮饭"
+        },
+        {
+            "calories": 520,
+            "description": "日式照烧鸡腿饭 + 味增汤"
+        },
+        {
+            "calories": 620,
+            "description": "番茄肉酱意面 + 凯撒沙拉"
+        },
+        {
+            "calories": 550,
+            "description": "清蒸鳕鱼 + 蒜蓉西兰花 + 紫薯"
+        },
+        {
+            "calories": 680,
+            "description": "韩式拌饭（少米饭） + 豆腐汤"
+        },
+        {
+            "calories": 500,
+            "description": "香煎三文鱼（200g） + 芦笋 + 糙米饭"
+        },
+        {
+            "calories": 590,
+            "description": "泰式绿咖喱鸡（配茉莉香米）"
+        },
+        {
+            "calories": 530,
+            "description": "香菇滑鸡煲仔饭 + 上汤娃娃菜"
+        },
+        {
+            "calories": 610,
+            "description": "墨西哥鸡肉卷（全麦饼） + 蔬菜沙拉"
+        },
+        {
+            "calories": 570,
+            "description": "红烧狮子头（2个） + 炒时蔬 + 白米饭"
+        }
+    ],
+    "dinner": [
+        {
+            "calories": 420,
+            "description": "虾仁蒸蛋 + 凉拌秋葵 + 玉米"
+        },
+        {
+            "calories": 380,
+            "description": "鸡肉蔬菜汤（含魔芋丝）"
+        },
+        {
+            "calories": 340,
+            "description": "烤三文鱼排（120g） + 水煮西兰花"
+        },
+        {
+            "calories": 300,
+            "description": "豆腐海鲜菇汤 + 凉拌黄瓜"
+        },
+        {
+            "calories": 410,
+            "description": "韩式大酱汤（少油） + 杂粮饭"
+        },
+        {
+            "calories": 360,
+            "description": "白灼虾（15只） + 蒜蓉菜心"
+        },
+        {
+            "calories": 320,
+            "description": "蔬菜鸡肉丸汤 + 蒸南瓜"
+        },
+        {
+            "calories": 390,
+            "description": "日式茶碗蒸 + 烤香菇 + 小份荞麦面"
+        },
+        {
+            "calories": 350,
+            "description": "凉拌鸡丝 + 番茄蛋花汤"
+        },
+        {
+            "calories": 330,
+            "description": "味噌豆腐汤 + 海藻沙拉"
+        }
+    ]
+}
